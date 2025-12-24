@@ -1,6 +1,0 @@
-{
-  "css.validate": false,
-  "[qml]": {
-    "editor.defaultFormatter": "theqtcompany.qt-qml"
-  }
-}

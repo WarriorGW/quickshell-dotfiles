@@ -1,7 +1,0 @@
-.config/fish/**/*nvm*.fish
-.config/fish/**/fish_variables
-
-.config/quickshell/.qmlls.*
-
-plymouth/wip_koty/
-sddm/wip_Hyprland/
